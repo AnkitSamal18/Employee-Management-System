@@ -1,0 +1,64 @@
+<!-- 🖥️ Dashboard Main Layout -->
+<div class="dashboard d-flex flex-column min-vh-100 bg-dark text-light">
+
+  <!-- 🖼️ Enhanced Carousel Section -->
+  <section class="dashboard-carousel flex-grow-1 py-4">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-4 text-warning">Employee Management Hub</h2>
+      
+      <ngb-carousel [interval]="4000" [pauseOnHover]="true">
+        <!-- Slide 1 - Add Employee -->
+        <ng-template ngbSlide>
+          <div class="carousel-slide" (click)="navigateTo('/add-employee')" style="cursor: pointer;">
+            <img src="../assets/image2.png" class="carousel-img" alt="Add Employee" />
+            <div class="carousel-overlay">
+              <div class="carousel-text">
+                <h2 class="fw-bold text-warning">Add Employee</h2>
+                <p class="fs-5">Seamlessly onboard new employees and assign roles efficiently.</p>
+                <button class="btn btn-warning mt-2 px-4 py-2 fw-semibold">Add Now</button>
+              </div>
+            </div>
+          </div>
+        </ng-template>
+
+        <!-- Slide 2 - View Employees -->
+        <ng-template ngbSlide>
+          <div class="carousel-slide" (click)="navigateTo('/show-all-employees')" style="cursor: pointer;">
+            <img src="../assets/image.png" class="carousel-img" alt="View Employees" />
+            <div class="carousel-overlay">
+              <div class="carousel-text">
+                <h2 class="fw-bold text-warning">Employee Directory</h2>
+                <p class="fs-5">View, update, or manage your entire workforce in one place.</p>
+                <button class="btn btn-warning mt-2 px-4 py-2 fw-semibold">View List</button>
+              </div>
+            </div>
+          </div>
+        </ng-template>
+
+        <!-- Slide 3 - Reports -->
+        <ng-template ngbSlide>
+          <div class="carousel-slide" (click)="navigateTo('/reports')" style="cursor: pointer;">
+            <img src="../assets/image1.png" class="carousel-img" alt="Reports" />
+            <div class="carousel-overlay">
+              <div class="carousel-text">
+                <h2 class="fw-bold text-warning">Reports & Analytics</h2>
+                <p class="fs-5">Gain insights into team performance and organizational metrics.</p>
+                <button class="btn btn-warning mt-2 px-4 py-2 fw-semibold">View Reports</button>
+              </div>
+            </div>
+          </div>
+        </ng-template>
+      </ngb-carousel>
+    </div>
+  </section>
+
+  <!-- 🧾 Routed Content Area -->
+  <section class="flex-grow-1 p-4 bg-light text-dark">
+    <router-outlet></router-outlet>
+  </section>
+
+  <!-- ⚙️ Footer -->
+  <footer class="bg-black text-center text-secondary py-4 border-top border-secondary mt-auto">
+    <small class="fs-6">© 2025 EMS | <span class="text-light fw-semibold">Ankit Samal</span></small>
+  </footer>
+</div>

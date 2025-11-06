@@ -1,67 +1,34 @@
-
-<br>
-
-<div class="container">
-
-<h3>Employee Details</h3>
-<br>
-<div class="box">
-    
-    <div>
-
-      <img src="../assets/download.jpg">
+<div class="employee-details-wrapper d-flex flex-column align-items-center min-vh-100">
+  <div class="glass-card col-11 col-md-8 col-lg-6 p-4 mt-5">
+    <div class="text-center mb-4">
+      <img src="../assets/download.jpg" alt="Employee Photo" class="employee-img mb-3" />
+      <h2 class="fw-bold text-light">Employee Details</h2>
     </div>
-<div >
-    <table  class=" table table-striped  border-dark  ">
-        <thead class=" table-dark">        
-        <tr>
-          <th  >Attribute</th>
-          <th  >Value</th>
-        </tr>
 
-    </thead>
-
-    <tbody>
-    <tr>
-          <td><b>Id</b></td>
-          <td>{{employee.id}}</td>
-        </tr>
-        <tr>
-          <td><b>First Name</b></td>
-          <td>{{employee.fname}}</td>
-        </tr>
-        <tr>
-          <td><b>Last Name</b></td>
-          <td>{{employee.lname}}</td>
-        </tr>
-        <tr>
-          <td><b>Email</b></td>
-          <td>{{employee.email}}</td>
-        </tr>
-        <tr>
-          <td><b>Salary</b></td>
-          <td>{{employee.salary}}</td>
-        </tr>
-        <tr>
-          <td><b>Department</b></td>
-          <td>{{employee.department}}</td>
-        </tr>
-        <tr>
-          <td><b>Designation</b></td>
-          <td>{{employee.designation}}</td>
-        </tr>
-        <tr>
-          <td><b>Joining Date</b></td>
-          <td>{{employee.joiningDate}}</td>
-        </tr>
-
-    </tbody>    
+    <div class="table-responsive">
+      <table class="table glass-table text-light">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Value</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><b>ID</b></td><td>{{employee.id}}</td></tr>
+          <tr><td><b>First Name</b></td><td>{{employee.fname}}</td></tr>
+          <tr><td><b>Last Name</b></td><td>{{employee.lname}}</td></tr>
+          <tr><td><b>Email</b></td><td>{{employee.email}}</td></tr>
+          <tr><td><b>Salary</b></td><td>{{employee.salary}}</td></tr>
+          <tr><td><b>Department</b></td><td>{{employee.department}}</td></tr>
+          <tr><td><b>Designation</b></td><td>{{employee.designation}}</td></tr>
+          <tr><td><b>Joining Date</b></td><td>{{employee.joiningDate}}</td></tr>
+        </tbody>
       </table>
+    </div>
 
-      <a routerLink="/updating-by-id/{{employee.id}}" id="btn1"class="btn btn-secondary">Update Details</a>
-      <a routerLink="/show-all-employees" id="btn2" class="btn btn-danger">Back</a>
-</div>
-    
-</div>
-
+    <div class="d-flex justify-content-center gap-3 mt-4">
+      <a routerLink="/updating-by-id/{{employee.id}}" class="btn btn-gradient-blue">Update</a>
+      <a routerLink="/show-all-employees" class="btn btn-gradient-red">Back</a>
+    </div>
+  </div>
 </div>

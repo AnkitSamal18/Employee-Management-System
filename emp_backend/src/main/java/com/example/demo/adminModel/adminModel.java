@@ -31,6 +31,9 @@ public class adminModel {
 	@Column(name="adminName")
 	private String adminName;
 	
+	@Column(name="adminEmail")
+	private String adminEmail;
+	
 	@Column(name="adminPassword")
 	private String adminPassword;
 	
@@ -48,6 +51,12 @@ public class adminModel {
 	}
 	public void setAdminName(String adminName) {
 		this.adminName = adminName;
+	}
+	public String getAdminEmail() {
+		return adminEmail;
+	}
+	public void setAdminEmail(String adminEmail) {
+		this.adminEmail = adminEmail;
 	}
 	public String getAdminPassword() {
 		return adminPassword;

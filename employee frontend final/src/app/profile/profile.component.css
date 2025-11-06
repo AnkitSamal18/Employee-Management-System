@@ -1,0 +1,53 @@
+.profile-wrapper {
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, #1e1e2f, #0c0c14);
+  backdrop-filter: blur(10px);
+}
+
+.profile-card {
+  width: 700px;
+  background: rgba(30, 30, 45, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease-in-out;
+}
+
+.profile-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 25px rgba(255, 193, 7, 0.15);
+}
+
+.avatar-wrapper {
+  background: radial-gradient(circle, rgba(255, 193, 7, 0.2), transparent);
+  padding: 1rem;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.profile-info .info-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+  color: #ddd;
+}
+
+.btn-outline-light:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: #f8f9fa;
+}
+
+.btn-outline-danger:hover {
+  background-color: rgba(255, 77, 77, 0.1);
+}
+
+.btn-warning {
+  background-color: #ffc107;
+  color: #000;
+  border: none;
+  transition: 0.2s;
+}
+
+.btn-warning:hover {
+  background-color: #ffcd39;
+  transform: scale(1.05);
+}

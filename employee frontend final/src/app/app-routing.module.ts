@@ -6,6 +6,9 @@ import { UpdateEmployeeComponent } from './update-employee/update-employee.compo
 import { ShowDetailsComponent } from './show-details/show-details.component';
 import { HomeComponent } from './home/home.component';
 import { AdminLoginComponent } from './admin-login/admin-login.component';
+import { DashboardComponent } from './dashboard/dashboard/dashboard.component';
+import { AuthGuard } from './auth.guard';
+import { ProfileComponent } from './profile/profile.component';
 
   
 
@@ -17,7 +20,9 @@ const routes: Routes = [
   {path:'updating-by-id/:id',component:UpdateEmployeeComponent},
   {path:'details-of-employee/:id',component:ShowDetailsComponent},
   {path:'home',component:HomeComponent},
-  {path:'login',component:AdminLoginComponent}
+  {path:'dashboard',component:DashboardComponent, canActivate: [AuthGuard] },
+  {path:'login',component:AdminLoginComponent},
+  {path:'profile',component:ProfileComponent, canActivate: [AuthGuard] }
 ];
 
 @NgModule({

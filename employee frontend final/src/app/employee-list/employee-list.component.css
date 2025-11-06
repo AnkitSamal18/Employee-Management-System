@@ -1,19 +1,153 @@
-.btn{
-    margin-right: 20px;
-    box-shadow: 10 4px 8px rgba(0, 0, 0, 0.1);
-
+/* 🌈 Page Background */
+.employee-list-wrapper {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  background-attachment: fixed;
+  min-height: 100vh;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  padding-bottom: 3rem;
 }
 
-.inline{
-    display: flex;
+/* 🧊 Glass Card Container */
+.glass-card {
+  backdrop-filter: blur(20px);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  color: #fff;
 }
 
-
-.inline .btn{
-    margin-left: 1rem;
+/* 🔍 Search Bar */
+.search-bar input {
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  transition: 0.3s ease;
 }
 
-input{
-    border: 1px solid #000000;
-    box-shadow: 10 4px 8px rgba(0, 0, 0, 0.1);
+.search-bar input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.search-bar input:focus {
+  outline: none;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
+}
+
+.btn-gradient {
+  background: linear-gradient(135deg, #36d1dc, #5b86e5);
+  border: none;
+  color: #fff;
+  border-radius: 10px;
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-gradient:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+
+/* 📋 Transparent Table */
+.table {
+  width: 100%;
+  color: #fff;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 15px;
+  overflow: hidden;
+  background-color: transparent !important;
+}
+
+.table,
+.table * {
+  background-color: transparent !important;
+}
+
+/* 🧊 Table Header */
+.table-header {
+  background: rgba(255, 255, 255, 0.12) !important;
+  backdrop-filter: blur(10px);
+  color: #fff;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* 🪞 Table Rows */
+.table tbody tr {
+  background: rgba(255, 255, 255, 0.05) !important;
+  transition: background 0.3s ease, transform 0.2s ease;
+  border-radius: 12px;
+}
+.table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.18) !important;
+  transform: scale(1.01);
+}
+
+/* ✨ Rounded Table Corners */
+.table thead:first-child tr:first-child th:first-child {
+  border-top-left-radius: 15px;
+}
+.table thead:first-child tr:first-child th:last-child {
+  border-top-right-radius: 15px;
+}
+.table tbody:last-child tr:last-child td:first-child {
+  border-bottom-left-radius: 15px;
+}
+.table tbody:last-child tr:last-child td:last-child {
+  border-bottom-right-radius: 15px;
+}
+
+/* 💫 Gradient Buttons */
+.btn {
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  padding: 0.4rem 0.9rem;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.btn-update {
+  background: linear-gradient(135deg, #36d1dc, #5b86e5);
+}
+.btn-delete {
+  background: linear-gradient(135deg, #ff4b2b, #ff416c);
+}
+.btn-view {
+  background: linear-gradient(135deg, #43e97b, #38f9d7);
+}
+.btn:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+
+/* 🧩 Remove scrollbar flicker */
+.table-responsive {
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.table-responsive::-webkit-scrollbar {
+  display: none;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .glass-card {
+    padding: 1.5rem;
+  }
+  .table th,
+  .table td {
+    font-size: 0.85rem;
+  }
+  .search-bar input {
+    width: 130px;
+  }
 }

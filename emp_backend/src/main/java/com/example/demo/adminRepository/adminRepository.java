@@ -4,8 +4,11 @@ import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
 import com.example.demo.adminModel.adminModel;
+import java.util.List;
+
 
 @Repository
-public interface adminRepository extends JpaRepository<adminModel, Long> {
-
+public interface AdminRepository extends JpaRepository<adminModel, Long> {
+    adminModel findByAdminEmail(String adminEmail);
+    adminModel findByAdminPassword(String adminPassword);
 }

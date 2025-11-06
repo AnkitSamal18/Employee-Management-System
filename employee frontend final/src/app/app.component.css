@@ -1,28 +1,69 @@
-.nav-item{color:white;
-    margin-left: 2.5rem ;
-    font-size: 1rem;
-    
+/* app.component.css */
+.navbar {
+  background-color: #000 !important;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1200; /* higher than drawer overlay so navbar stays on top */
+  font-family: 'Poppins', sans-serif;
 }
 
+/* brand */
+.navbar-brand { font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
 
-
-.navbar{
-    color: white;
-    
-    background-color: black;
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    font-size: 3rem;
+/* the 3-dots button */
+.btn-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  border: 1px solid transparent;
+  padding: 0.35rem 0.6rem;
+  border-radius: 6px;
+  background: transparent;
 }
 
+.btn-icon i { font-size: 1.25rem; line-height: 1; }
 
-.logout-option {
-    display: none;
+/* small visible fallback text */
+.vis-text { margin-left: 0.5rem; color: #fff; font-size: 0.9rem; }
+
+/* hover behavior */
+.btn-icon:hover, .btn-icon:focus { background-color: rgba(255,255,255,0.04); color: #0d6efd; }
+
+/* Drawer/Sidebar */
+.drawer-sidebar {
+  position: fixed;
+  top: 0;
+  right: -300px; /* hidden by default */
+  width: 280px;
+  height: 100vh;
+  background-color: #0b0b0b;
+  color: #fff;
+  transition: right 0.35s ease;
+  z-index: 1300; /* above navbar overlay but below navbar itself so close btn visible */
+  box-shadow: 2px 0 18px rgba(0,0,0,0.6);
+  overflow-y: auto;
+  padding-top: 1rem;
 }
 
-.nav-item:hover .logout-option {
-    /* display: inline; */
+/* when active */
+.drawer-sidebar.active { right: 0; }
 
-    display: block;
+/* overlay */
+.drawer-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.45);
+  z-index: 1290; /* behind drawer but above page content */
 }
+
+/* internal nav links */
+.drawer-sidebar .nav-link { color: #e6e6e6; padding: 0.6rem 1rem; border-radius: 6px; }
+.drawer-sidebar .nav-link:hover { background: rgba(255,255,255,0.03); color: #fff; }
+
+/* close button style */
+.btn-close-light { background: transparent; border: none; padding: 0.2rem; }

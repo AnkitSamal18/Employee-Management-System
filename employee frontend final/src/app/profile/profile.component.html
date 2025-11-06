@@ -1,0 +1,56 @@
+<div class="profile-wrapper d-flex justify-content-center align-items-center py-10 ">
+  <div class="profile-card shadow-lg border-0 rounded-4 p-4 text-light ">
+    
+    <!-- 👤 Profile Avatar -->
+    <div class="text-center mb-3">
+      <div class="avatar-wrapper mx-auto">
+        <i class="bi bi-person-circle text-warning" style="font-size: 6rem;"></i>
+      </div>
+    </div>
+
+    <!-- 🧾 Username with Inline Edit -->
+    <div class="d-flex justify-content-center align-items-center mb-2">
+      <h3 *ngIf="!isEditingName" class="fw-bold mb-0">{{ username }}</h3>
+
+      <input *ngIf="isEditingName" type="text"
+             [(ngModel)]="editableUsername"
+             class="form-control form-control-sm w-50 text-center bg-dark text-light border-warning"
+             placeholder="Enter name"
+             (keyup.enter)="saveName()" />
+
+      <button class="btn btn-sm btn-warning ms-2 rounded-circle"
+              (click)="toggleEditName()">
+        <i class="bi" [ngClass]="isEditingName ? 'bi-check-lg' : 'bi-pencil-square'"></i>
+      </button>
+    </div>
+
+    <p class="text-secondary small">{{ role }}</p>
+    <hr class="border-secondary opacity-25">
+
+    <!-- 📋 Profile Info -->
+    <div class="profile-info mt-4 px-3">
+      <div class="info-item">
+        <i class="bi bi-envelope-fill text-warning me-2"></i>
+        <span><strong>Email:</strong> {{ email }}</span>
+      </div>
+      <div class="info-item">
+        <i class="bi bi-person-badge-fill text-warning me-2"></i>
+        <span><strong>Role:</strong> {{ role }}</span>
+      </div>
+      <div class="info-item">
+        <i class="bi bi-calendar-event text-warning me-2"></i>
+        <span><strong>Joined On:</strong> {{ joinDate }}</span>
+      </div>
+    </div>
+
+    <!-- ⚙️ Action Buttons -->
+    <div class="mt-4 d-flex justify-content-center gap-3 flex-wrap">
+      <button class="btn btn-outline-light px-3">
+        <i class="bi bi-key-fill me-2"></i>Change Password
+      </button>
+      <button class="btn btn-outline-danger px-3" (click)="logout()">
+        <i class="bi bi-box-arrow-right me-2"></i>Logout
+      </button>
+    </div>
+  </div>
+</div>

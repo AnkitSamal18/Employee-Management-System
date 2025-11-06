@@ -1,44 +1,116 @@
-body{
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-}
-footer{
-    margin-top: auto;
-}
-
-.full-width-button {
-    width: 100%; 
-}  
-
-
-form {
-    /* border: 1px solid #454545;  */
-    padding: 20px; /* Add some padding for better visual appearance */
-    box-shadow: 10px 4px 8px rgba(0, 0, 0, 0.1);
+/* 🌌 Background Wrapper */
+.add-employee-wrapper {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  backdrop-filter: blur(10px);
 }
 
-button{
-    box-shadow: 10px 4px 8px rgba(0, 0, 0, 0.1);
+/* 💎 Glass Card Container */
+.glass-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.3);
+  color: #fff;
+  padding: 2rem;
+  width: 100%;
+  max-width: 700px;
 }
 
-.form-container {
-    border: 1px solid #000000; 
-    padding: 20px; /* Add some padding for better visual appearance */
-}
-/* 
-.lable{
-    border: 1px solid #000000;  
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-} */
-
-input{
-    border: 1px solid #000000;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+/* 🏷️ Labels */
+label {
+  color: #f5f5f5;
+  font-weight: 500;
 }
 
-select{
-    border: 1px solid #000000;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+/* ✨ Inputs & Selects */
+input.form-control,
+select.form-select,
+textarea.form-control {
+  background: rgba(255, 255, 255, 0.15) !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  border-radius: 10px;
+  color: #fff !important;
+  padding: 10px 12px;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(6px);
+}
 
+input.form-control::placeholder,
+textarea.form-control::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+input.form-control:focus,
+select.form-select:focus,
+textarea.form-control:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.25) !important;
+  border-color: rgba(255, 255, 255, 0.6) !important;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
+  color: #fff !important;
+}
+
+/* Dropdown Text */
+option {
+  color: #000;
+  background: #fff;
+}
+
+/* 🌈 Gradient Buttons */
+.btn {
+  border-radius: 12px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: transform 0.2s ease-in-out, box-shadow 0.3s ease;
+  color: #fff;
+}
+
+.btn-success {
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  border: none;
+}
+
+.btn-danger {
+  background: linear-gradient(90deg, #ff4b2b, #ff416c);
+  border: none;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+  opacity: 0.95;
+}
+
+/* ⚠️ Validation Feedback */
+.invalid-feedback {
+  font-size: 0.8rem;
+  color: #ffbaba;
+}
+
+/* ✨ Glow animation (optional) */
+@keyframes subtle-glow {
+  from {
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+  }
+  to {
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.4);
+  }
+}
+
+/* 🧩 Responsive Adjustments */
+@media (max-width: 768px) {
+  .glass-card {
+    padding: 1.5rem;
+  }
+
+  .btn {
+    width: 100%;
+    margin-bottom: 10px;
+  }
 }

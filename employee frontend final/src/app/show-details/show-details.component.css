@@ -1,29 +1,92 @@
-table {
-    width: 40%;
-    margin-left: 8rem;
-    margin-top: 0.5rem;
-    border-collapse: collapse;
-    outline: 1px solid black; 
-  }
-#btn1{
-  margin-left: 8rem;
-
+/* 🌈 Background */
+.employee-details-wrapper {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  padding-top: 60px;
+  color: #f8f9fa;
 }
 
-#btn2{
-  margin-left: 1rem;
+/* 🧊 Compact glass card */
+.glass-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.3);
+  color: #f8f9fa;
+  transition: transform 0.3s ease;
+  max-width: 700px;
 }
-  .box{
-    width: 100%;
-    display: flex;
-    flex-wrap: wrap;
-   
-  }
 
-  img{
-    margin-top: 0.3rem;
-    width: 15rem;
-    height: 12rem;
-  }
+.glass-card:hover {
+  transform: translateY(-3px);
+}
 
-  
+/* 🧊 Transparent Bootstrap table */
+.table.glass-table {
+  --bs-table-bg: transparent !important;
+  --bs-table-striped-bg: transparent !important;
+  --bs-table-hover-bg: rgba(255, 255, 255, 0.1) !important;
+  --bs-table-color: #f8f9fa !important;
+  background: rgba(255, 255, 255, 0.05) !important;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* 🩶 Table header */
+.table.glass-table thead {
+  background: rgba(255, 255, 255, 0.15) !important;
+  color: #fff !important;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.9rem;
+}
+
+/* 🩶 Table cells */
+.table.glass-table th,
+.table.glass-table td {
+  border-color: rgba(255, 255, 255, 0.2) !important;
+  padding: 10px 14px;
+  color: #f8f9fa !important;
+}
+
+.table.glass-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.2) !important;
+  transition: all 0.3s ease;
+}
+
+/* 💫 Buttons */
+.btn {
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  padding: 8px 18px;
+  color: #fff;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.btn-gradient-blue {
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+}
+
+.btn-gradient-red {
+  background: linear-gradient(90deg, #ff4b2b, #ff416c);
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.3);
+}
+
+/* 🖼️ Employee image */
+.employee-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
